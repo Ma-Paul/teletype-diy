@@ -1,0 +1,27 @@
+- Projektüberblick:
+    Am Schluss schreiben
+- Motivation/Fragestellung:
+    Video über TTY
+    Tägliches Arbeiten mit Terminal
+    Zusammenhang bisher nicht so klar
+    Wollten wir selber bauen
+- Technische Grundlagen:
+    Wie funktioniert Serielle Schnittstelle
+    Technische Zeichnung, Messung mit Oszi, BSP: Ascii(A)=65
+    Was ist ASCII-Code
+    Serielle Schnittstelle (ttl und ?, Fachbegriffe, für Drucker -5V und Baustein mit MAX?)
+    Wie funktioniert PS/2 (Technische Zeichungen, Data Clock, ...)
+- Eigene Kapitel
+    1. Ascii & Serielle Schnittstelle
+    2. Serielle Schnittstelle vom Arduino (ttl) vs. Serielle Schnittstelle vom Drucker
+    3. Hello World: Arduino kann Text senden über Arduino Schnittstelle konvertiert auf Drucker Schnittstelle
+    4. Tastatur Daten über PS/2 an Arduino
+	4.1 Wie funktioniert PS/2 (Data/Clock)
+	4.2 Messung
+	4.3 Konvertierung auf dem Arduino von PS/2 nach Ascii
+- Ergebnis(-Diskussion)
+- Fazit und Ausblick
+    Farbsensoren mit 2 Bändern (Schwarz/Weiß)
+    Eingeben von Text in PS/2 Tastatur -> Ausgabe von 2 Bändern
+- Quellen
+- Danksagung

@@ -67,6 +67,7 @@ void loop() {
             Serial.write('J');
             Serial.write(0xB4);
             mySerial.write('Y');*/
+            
             Serial.write(0x1B);
             Serial.write('$');
             Serial.write(150);
